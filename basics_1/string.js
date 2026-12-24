@@ -17,7 +17,7 @@ const repoCount=20
 // //master string methods is a good way
 
 // console.log(gamename[0])
-// console.log(gamename.__proto__)
+// console.log(gamename.__proto__)//prototype is an base object that other objcets can inherit and contains some functions like istrsing() etc
 console.log(gamename.length);
 console.log(gamename.toUpperCase)
 //.charAt find the value at a particular index
